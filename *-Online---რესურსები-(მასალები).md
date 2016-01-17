@@ -17,6 +17,7 @@ http://www.turbosquid.com/3d-models/planets-solar-solarsystem-3d-max/603339 - so
 --- Textures ---<br>
 http://planetpixelemporium.com/planets.html - Planets<br>
 http://freebitmaps.blogspot.com<br>
+http://pics-about-space.com/sun-texture-map-nasa?p=3<br>
 
 --- Unity3D Projects (assetstore) ---<br>
 https://www.assetstore.unity3d.com/en/#!/content/16139<br>
