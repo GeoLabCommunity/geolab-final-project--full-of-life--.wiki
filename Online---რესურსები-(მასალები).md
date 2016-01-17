@@ -9,4 +9,5 @@ https://3dwarehouse.sketchup.com/collection.html?id=18b6d66cf72cddac74eeede3725b
 --- Free Models ---<br>
 https://3dwarehouse.sketchup.com/collection.html?id=18b6d66cf72cddac74eeede3725b1c12 - planets<br>
 http://www.3dcadbrowser.com/3dmodels.aspx?collection=space - space 3D models<br>
+http://www.3dcadbrowser.com/download.aspx?3dmodel=862 - Jupiter<br>
 
