@@ -11,3 +11,6 @@ https://3dwarehouse.sketchup.com/collection.html?id=18b6d66cf72cddac74eeede3725b
 http://www.3dcadbrowser.com/3dmodels.aspx?collection=space - space 3D models<br>
 http://www.3dcadbrowser.com/download.aspx?3dmodel=862 - Jupiter<br>
 
+--- Textures ---
+http://planetpixelemporium.com/planets.html - Planets<br>
+
