@@ -13,6 +13,7 @@ http://www.3dcadbrowser.com/download.aspx?3dmodel=862 - Jupiter<br>
 
 --- Textures ---<br>
 http://planetpixelemporium.com/planets.html - Planets<br>
+http://freebitmaps.blogspot.com<br>
 
 --- Unity3D Projects (assetstore) ---<br>
 https://www.assetstore.unity3d.com/en/#!/content/16139<br>
