@@ -7,6 +7,6 @@ http://nasa3d.arc.nasa.gov/detail/mars-rover-curiosity - Mars Rover <br>
 https://3dwarehouse.sketchup.com/collection.html?id=18b6d66cf72cddac74eeede3725b1c12<br>
 
 --- Free Models ---<br>
-https://3dwarehouse.sketchup.com/collection.html?id=18b6d66cf72cddac74eeede3725b1c12 - <br>
+https://3dwarehouse.sketchup.com/collection.html?id=18b6d66cf72cddac74eeede3725b1c12 - planets<br>
 http://www.3dcadbrowser.com/3dmodels.aspx?collection=space - space 3D models<br>
 
