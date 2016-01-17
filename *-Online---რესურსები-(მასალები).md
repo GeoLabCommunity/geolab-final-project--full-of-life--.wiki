@@ -27,6 +27,7 @@ https://github.com/sotos82/SolarSystemSimulatorGame<br>
 --- Unity3D Demos (tuts) ---<br>
 https://www.youtube.com/watch?v=kXrt0y43-M0<br>
 https://www.youtube.com/watch?v=sUZRQB2FYjs<br>
+https://www.assetstore.unity3d.com/en/#!/content/7095<br>
 
 --- სხვადასხვა ---<br>
 http://skybox.xaelan.com/index.php?page=tool - skybox for spaceengineers<br>
