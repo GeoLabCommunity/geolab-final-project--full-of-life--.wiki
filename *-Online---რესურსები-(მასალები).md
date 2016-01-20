@@ -14,6 +14,8 @@ http://www.3dcadbrowser.com/download.aspx?3dmodel=862 - Jupiter<br>
 --- ფასიანი 3D Models ---<br>
 http://www.turbosquid.com/3d-models/planets-solar-solarsystem-3d-max/603339 - sol.system<br>
 
+--- SUN ---<br>
+http://www.helioviewer.org/<br>
 --- Textures ---<br>
 http://planetpixelemporium.com/planets.html - Planets<br>
 http://freebitmaps.blogspot.com<br>
