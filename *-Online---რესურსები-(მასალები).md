@@ -33,6 +33,6 @@ https://www.youtube.com/watch?v=sUZRQB2FYjs<br>
 https://www.assetstore.unity3d.com/en/#!/content/7095<br>
 
 --- სხვადასხვა ---<br>
-http://videos.spacetelescope.org/gigagalaxyzoom/images.html<br>
+http://videos.spacetelescope.org/gigagalaxyzoom/images.html - giga galaxy zoom<br>
 http://skybox.xaelan.com/index.php?page=tool - skybox for spaceengineers<br>
 http://alexcpeterson.com/spacescape/ - skybox gen<br>
